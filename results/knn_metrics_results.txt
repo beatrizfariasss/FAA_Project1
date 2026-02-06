@@ -65,4 +65,4 @@ Validation Accuracy: 100.00%
 weighted avg       0.86      0.84      0.84      7172
 
 Test Accuracy: 84.50%
-Training Time: 218.40s
+Training Time: 170.40s
